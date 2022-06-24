@@ -38,7 +38,7 @@ catch (error) {
 }
 ```
 
-The `Client.sendMessage()` method returns a `Promise` that resolves when the message has been sent. The promise rejects when the submitted credentials are invalid, or if any error occurred while sending the message.
+The `Client.sendMessage()` method returns a `Promise` that resolves when the message has been sent.
 
 > The text of the messages will be automatically truncated to **160** characters: you can't send multipart messages using this library.
 
