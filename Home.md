@@ -43,6 +43,6 @@ The `Client.sendMessage()` method returns a `Promise` that resolves when the mes
 > The text of the messages will be automatically truncated to **160** characters: you can't send multipart messages using this library.
 
 ## See also
-- [API reference](https://cedx.github.io/free-mobile.js)
+- [API reference](https://docs.belin.io/free-mobile.js)
 - [npm package](https://www.npmjs.com/package/@cedx/free-mobile)
 - [Code coverage](https://app.codecov.io/gh/cedx/free-mobile.js)
